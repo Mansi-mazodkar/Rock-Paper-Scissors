@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎮 Rock Paper Scissors</h1>
+        <div class="score-board">
+            <div class="score-item">
+                <p>Your Score</p>
+                <p class="score-value" id="player-score">0</p>
+            </div>
+            <div class="divider">vs</div>
+            <div class="score-item">
+                <p>Computer Score</p>
+                <p class="score-value" id="computer-score">0</p>
+            </div>
+        </div>
+        
+        <div class="game-area">
+            <div class="choices">
+                <button id="rock" class="choice-btn">🪨 Rock</button>
+                <button id="paper" class="choice-btn">📄 Paper</button>
+                <button id="scissors" class="choice-btn">✂️ Scissors</button>
+            </div>
+            
+            <div class="results">
+                <div class="player-result">
+                    <p class="label">Your Choice</p>
+                    <p class="choice-display" id="player-choice">-</p>
+                </div>
+                <div class="vs-display">VS</div>
+                <div class="computer-result">
+                    <p class="label">Computer's Choice</p>
+                    <p class="choice-display" id="computer-choice">-</p>
+                </div>
+            </div>
+            
+            <p id="result" class="result-message"></p>
+        </div>
+        
+        <div class="controls">
+            <button id="reset" class="reset-btn">🔄 Reset Game</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
